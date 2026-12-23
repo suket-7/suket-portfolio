@@ -48,11 +48,12 @@ const projects: Project[] = [
 
 const more: Project[] = [
   {
-    name: "LiftIQ",
-    summary: "A fitness app for Indian lifters: workouts, Indian food logging with barcode scanning, step counting and an AI coach.",
+    name: "Thrive",
+    summary: "A fitness app for Indian lifters: workouts, an AI coach, meal logging by photo, voice or barcode, and run, sleep and step tracking.",
     points: [],
     stack: "React Native, Expo, TypeScript, Node.js, MongoDB",
-    code: `${GITHUB}/liftiq`,
+    live: "https://movewiththrive.com",
+    code: `${GITHUB}/thrive`,
   },
   {
     name: "AlgoRace",
