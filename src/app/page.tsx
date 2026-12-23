@@ -10,7 +10,7 @@ type Project = {
   points: string[];
   stack: string;
   live?: string;
-  code: string;
+  code?: string;
   image?: string;
   alt?: string;
 };
@@ -53,7 +53,6 @@ const more: Project[] = [
     points: [],
     stack: "React Native, Expo, TypeScript, Node.js, MongoDB",
     live: "https://movewiththrive.com",
-    code: `${GITHUB}/thrive`,
   },
   {
     name: "AlgoRace",
@@ -83,7 +82,7 @@ function Links({ project }: { project: Project }) {
   return (
     <div className="mt-4 flex flex-wrap gap-x-6 text-link">
       {project.live && <Out href={project.live}>Open {project.name}</Out>}
-      <Out href={project.code}>{project.name} code</Out>
+      {project.code && <Out href={project.code}>{project.name} code</Out>}
     </div>
   );
 }
